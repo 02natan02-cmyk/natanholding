@@ -146,8 +146,8 @@
     tyH: 'Dziękujemy za wiadomość.', tyP: 'Dotarła do nas. Odpowiemy najszybciej, jak to możliwe.',
     backHome: 'Powrót do strony głównej',
     plNote: 'Teksty prawne (nota prawna i polityka prywatności) są dostępne wyłącznie w języku niemieckim, który jest wiążący.',
-    metaTitle: 'Natan Holding GmbH – Natan Wojtasczyk | Udziały z Saarbrücken, myślenie globalne',
-    metaDesc: 'Natan Holding GmbH założyciela Natana Wojtasczyka: udziały w Pflege24-7 i Opieka24-7, Falcon Eye i Natan Küchenmontage w przygotowaniu, długoterminowe inwestycje.'
+    metaTitle: 'Natan Holding GmbH – udziały z Saarbrücken',
+    metaDesc: 'Natan Holding GmbH Natana Wojtasczyka: udziały w Pflege24-7 i Opieka24-7, kolejne firmy w przygotowaniu, długoterminowe inwestycje z Saary.'
   };
   /*EN_START*/var EN = {
      "skip": "Skip to content",
@@ -433,8 +433,8 @@
      "railAria": "Chapters",
      "nzFlAria": "Show Ulaanbaatar on the globe",
      "legalAria": "Legal",
-     "metaTitle": "Natan Holding GmbH – Natan Wojtasczyk | Investments from Saarbrücken, with a global outlook",
-     "metaDesc": "Natan Holding GmbH, founded by Natan Wojtasczyk: stakes in Pflege24-7 and Opieka24-7, Falcon Eye and Natan Küchenmontage in preparation, long-term investments – rooted in Saarland, at home in the world.",
+     "metaTitle": "Natan Holding GmbH – Investments from Saarbrücken",
+     "metaDesc": "Natan Holding GmbH by Natan Wojtasczyk: stakes in Pflege24-7 and Opieka24-7, further companies in preparation, long-term investments from Saarland.",
      "plNote": "Legal texts (legal notice and privacy policy) are available in German only; the German version is binding."
     };/*EN_END*/
   var DE_EXTRA = { menuAriaClose: 'Menü schließen', tourStop: 'Weltreise stoppen', tourStart: 'Weltreise starten' };

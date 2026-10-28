@@ -829,3 +829,5 @@ html.cur-drag .cursor__ring b{opacity:1}
 @media (max-width:820px){.nmap{margin:0 calc(-1*clamp(18px,2.4vw,28px)) 12px;border-radius:0;border-left:0;border-right:0}.nmap__lg{left:12px;bottom:8px;font-size:9.5px;gap:4px 12px}.nmap__lg .s{display:none}}
 .life{height:500vh;height:500svh}
 .rm .life,.no-gl .life{height:auto}
+/* Links in Fließtext-Listen (z. B. Falcon Eye im Fuß) auch ohne Farbe erkennbar */
+footer li > a[href^="http"]{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
