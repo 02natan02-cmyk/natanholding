@@ -4,4 +4,4 @@ Website der Natan Holding GmbH (Saarbrücken, HRB 111639). Statische Seite, geho
 
 - `index.html` – Startseite (DE/PL)
 - `impressum.html`, `datenschutz.html`
-- Kontaktformular über FormSubmit an info@natanholding.de
+- Kontaktformular über Make (Szenario „Natan Holding · Kontaktformular“) an info@natan.saarland
